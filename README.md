@@ -1,0 +1,20 @@
+## Hi, I'm Mehrdad 👋
+
+I'm a Computer Science student in Łódź, Poland, looking for a junior data analyst role.
+I completed the **Google Data Analytics** and **Google Advanced Data Analytics** certificates, and I like using data to answer real questions.
+
+### Projects
+
+| Project | What it's about | Tools |
+|---|---|---|
+| [Cyclistic Bike-Share](https://github.com/MehrdadShadan/cyclistic-bike-share-analysis) | How members and casual riders use bikes differently (6M+ trips) | Python, pandas, Matplotlib |
+| [Waze User Churn](https://github.com/MehrdadShadan/waze-user-churn) | Why users stop using the app, and whether we can predict it | Python, statistics, scikit-learn, XGBoost |
+| [Salifort Employee Retention](https://github.com/MehrdadShadan/salifort-employee-retention) | Why employees leave, with a model that finds 93% of leavers | Python, scikit-learn |
+
+### Tools
+
+Python (pandas, Matplotlib, scikit-learn) · SQL · Excel · Tableau · Jupyter
+
+### Contact
+
+🌐 [Portfolio](https://mehrdadshadan.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/mehrdad-shadan-84344b256/)
