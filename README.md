@@ -10,6 +10,7 @@ I completed the **Google Data Analytics** and **Google Advanced Data Analytics**
 | [Cyclistic Bike-Share](https://github.com/MehrdadShadan/cyclistic-bike-share-analysis) | How members and casual riders use bikes differently (6M+ trips) | Python, pandas, Matplotlib |
 | [Waze User Churn](https://github.com/MehrdadShadan/waze-user-churn) | Why users stop using the app, and whether we can predict it | Python, statistics, scikit-learn, XGBoost |
 | [Salifort Employee Retention](https://github.com/MehrdadShadan/salifort-employee-retention) | Why employees leave, with a model that finds 93% of leavers | Python, scikit-learn |
+| [HR Turnover in SQL](https://github.com/MehrdadShadan/hr-attrition-sql) | The same HR data, answered with 10 SQL queries | SQL (SQLite) |
 
 ### Tools
 
