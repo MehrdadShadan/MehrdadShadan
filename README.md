@@ -1,7 +1,7 @@
 ## Hi, I'm Mehrdad 👋
 
 I'm a Computer Science student in Łódź, Poland, looking for a junior data analyst role.
-I completed the **Google Data Analytics** and **Google Advanced Data Analytics** certificates, and I like using data to answer real questions.
+I completed the **Google Data Analytics**, **Google Advanced Data Analytics** and **Microsoft SQL Server** certificates, and I like using data to answer real questions.
 
 ### Projects
 
@@ -11,6 +11,7 @@ I completed the **Google Data Analytics** and **Google Advanced Data Analytics**
 | [Waze User Churn](https://github.com/MehrdadShadan/waze-user-churn) | Why users stop using the app, and whether we can predict it | Python, statistics, scikit-learn, XGBoost |
 | [Salifort Employee Retention](https://github.com/MehrdadShadan/salifort-employee-retention) | Why employees leave, with a model that finds 93% of leavers | Python, scikit-learn |
 | [HR Turnover in SQL](https://github.com/MehrdadShadan/hr-attrition-sql) | The same HR data, answered with 10 SQL queries | SQL (SQLite) |
+| [Car Rental System](https://github.com/MehrdadShadan/software-engineering-team-project) | University team project with Ali Deniz Sen: an API for booking cars, with 53 tests | Python, FastAPI, SQL, Pytest |
 
 ### Tools
 
