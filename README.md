@@ -12,6 +12,8 @@ I completed the **Google Data Analytics**, **Google Advanced Data Analytics** an
 | [Salifort Employee Retention](https://github.com/MehrdadShadan/salifort-employee-retention) | Why employees leave, with a model that finds 93% of leavers | Python, scikit-learn |
 | [HR Turnover in SQL](https://github.com/MehrdadShadan/hr-attrition-sql) | The same HR data, answered with 10 SQL queries | SQL (SQLite) |
 | [Car Rental System](https://github.com/MehrdadShadan/software-engineering-team-project) | Group work at university: an API for booking cars, with 53 tests | Python, FastAPI, SQL, Pytest |
+| [Warehouse Database](https://github.com/MehrdadShadan/warehouse-database-sql-server) | What is running low, and which pallets were forgotten: 5 tables and 12 queries on invented data | SQL Server |
+| [Warehouse Stock Tracker](https://github.com/MehrdadShadan/warehouse-stock-tracker) | A small program that tracks pallets and warns about low stock | Python, SQL, Excel, Pytest |
 
 ### Tools
 
